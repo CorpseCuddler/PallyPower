@@ -1,0 +1,24 @@
+﻿## Interface: 30300
+## Author: CorpseCuddler
+## Title: PallyPower
+## Version: v1
+## Notes: Raid/Party Paladin buffs
+
+## DefaultState: enabled
+## Dependencies:
+## OptionalDeps: Ace2, RosterLib, DewdropLib
+
+## SavedVariables: PallyPowerDB, PallyPower_Assignments, PallyPower_NormalAssignments, PallyPower_AuraAssignments, PallyPower_SavedPresets
+
+
+#@no-lib-strip@
+embeds.xml
+#@end-no-lib-strip@
+
+locale\enUS.lua
+
+
+PallyPower.lua
+PallyPowerValues.lua
+PallyPowerOptions.lua
+PallyPower.xml
